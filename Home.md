@@ -1,1 +1,2 @@
-![Test](C:\Users\praveshkumar.shukla\Desktop\test.jpg)Welcome to the workdata wiki!
+Welcome to the workdata wiki!
+
